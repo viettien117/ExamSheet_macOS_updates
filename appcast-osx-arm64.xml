@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamSheet on macOS (Apple Silicon)</description>
     <language>vi</language>
 
-  <item><title>Version 1.0.13</title><pubDate>Sun, 29 Nov 2026 10:26:45 +0700</pubDate><sparkle:version>1.0.13</sparkle:version><description><![CDATA[
+  <item><title>Version 1.0.14</title><pubDate>Sun, 13 Dec 2026 15:04:49 +0700</pubDate><sparkle:version>1.0.14</sparkle:version><description><![CDATA[
+        <h3>Version 1.0.14</h3>
+        <p>Tạo phiếu tới 100 câu (từ 76 câu tối đa 5 phương án); tên tệp riêng cho phiếu rọc phách. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamSheet_macOS_updates/releases/download/v1.0.14/ExamSheet-1.0.14-osx-arm64.zip" length="51010908" type="application/octet-stream" sparkle:version="1.0.14" sparkle:os="macos" sparkle:edSignature="P0s+wSxjk0xRxbRYSNxLQZJQ4zFVh0O4HmiijWAlBn//0JZdhuXyEpguN4gr+YTamiQkauVEt7IsJmLq94xbDw==" /></item><item><title>Version 1.0.13</title><pubDate>Sun, 29 Nov 2026 10:26:45 +0700</pubDate><sparkle:version>1.0.13</sparkle:version><description><![CDATA[
         <h3>Version 1.0.13</h3>
         <p>Thêm phiếu có rọc phách: phần phách ghi tên cắt rời trước khi chấm, bài làm chỉ mang số phách (2–3 chữ số, tô hoặc ghi tay). • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
       ]]></description><enclosure url="https://github.com/viettien117/ExamSheet_macOS_updates/releases/download/v1.0.13/ExamSheet-1.0.13-osx-arm64.zip" length="51009678" type="application/octet-stream" sparkle:version="1.0.13" sparkle:os="macos" sparkle:edSignature="MGKgmvcIqq1JUuYP0FBQo7HWjkVI8oRyGyyjTY8BTi0mO1Ogw59IAWst8qJXlpKC4yjvHAPoSsxRTEJBr87PAg==" /></item><item><title>Version 1.0.12</title><pubDate>Sat, 14 Nov 2026 13:19:38 +0700</pubDate><sparkle:version>1.0.12</sparkle:version><description><![CDATA[
